@@ -1,22 +1,9 @@
-# Exemples MCP FR
+# Exemples MCP en français
 
-Exemples et tutoriels complets pour connecteurs MCP (Claude) en français.
+Un premier connecteur MCP volontairement court, pour comprendre le protocole : [calcul de TVA](serveurs/calcul-tva/serveur.py), un seul fichier Python sans dépendance, avec son test.
 
-## 📦 Inclus
+[Installation pas à pas](docs/INSTALLATION.md)
 
-- **serveurs/** : Implémentations de serveurs MCP
-- **clients/** : Clients MCP d'exemple
-- **docs/** : Guides d'installation et de configuration
+**English**: a minimal, dependency-free MCP server in Python (French VAT calculator), with a test.
 
-## ⚙️ Installation
-
-Consulter [docs/INSTALLATION.md](docs/INSTALLATION.md) pour les prérequis et étapes d'installation.
-
-## 🔗 Ressources
-
-- [Documentation MCP officielle](https://modelcontextprotocol.io)
-- [Claude Developer](https://claude.ai/code)
-
----
-
-**En savoir plus** : [businessdigital.fr](https://businessdigital.fr)
+Licence MIT. Maintenu par [BusinessDigital.fr](https://businessdigital.fr). Mise à jour : 30 décembre 2026.

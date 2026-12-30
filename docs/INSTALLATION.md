@@ -1,18 +1,12 @@
-# Installation des connecteurs MCP
+# Installation
 
-## Prérequis
+Prérequis : Python 3.9 ou plus, Claude Code. Aucune bibliothèque à installer.
 
-- Node.js 18+
-- npm ou yarn
-- Claude Code ou Claude Agent SDK
+```bash
+git clone https://github.com/franckparienti/exemples-mcp-fr
+cd exemples-mcp-fr
+python3 serveurs/calcul-tva/test_serveur.py
+claude mcp add calcul-tva -- python3 "$PWD/serveurs/calcul-tva/serveur.py"
+```
 
-## Étapes
-
-1. Cloner le dépôt
-2. Installer les dépendances : `npm install`
-3. Configurer les credentials (voir les fichiers `.env.example`)
-4. Tester localement avant le déploiement
-
----
-
-Consulter le README pour plus d'informations.
+Demandez ensuite à Claude : « Calcule la TVA sur 1 800 € HT. »
